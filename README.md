@@ -229,7 +229,7 @@ Contributions are welcome! Please feel free to submit pull requests or open issu
 
 This project is for educational and research purposes. Please cite appropriately if used in academic work.
 
-## 📞 Contact
+## 📞 Contact 
 
 For questions or collaborations, please reach out through the project repository.
 
